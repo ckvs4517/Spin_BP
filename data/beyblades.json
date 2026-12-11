@@ -693,7 +693,7 @@
     "model": "BX-55-01",
     "series": "BX",
     "name": "荷魯斯粉碎 3-85MO",
-    "image": ""
+    "image": "./images/SR-PRD-077602-01.png"
   },
   {
     "id": "SR-PRD-077602-02",
@@ -701,7 +701,7 @@
     "model": "BX-55-02",
     "series": "BX",
     "name": "荷魯斯粉碎 1-60BS",
-    "image": ""
+    "image": "./images/SR-PRD-077602-02.png"
   },
   {
     "id": "SR-PRD-077602-03",
@@ -709,7 +709,7 @@
     "model": "BX-55-03",
     "series": "BX",
     "name": "雄獅獠牙 T9-65HT",
-    "image": ""
+    "image": "./images/SR-PRD-077602-03.png"
   },
   {
     "id": "SR-PRD-077602-04",
@@ -717,7 +717,7 @@
     "model": "BX-55-04",
     "series": "BX",
     "name": "極狐爆擊 R6-70A",
-    "image": ""
+    "image": "./images/SR-PRD-077602-04.png"
   },
   {
     "id": "SR-PRD-077602-05",
@@ -725,7 +725,7 @@
     "model": "BX-55-05",
     "series": "BX",
     "name": "三角強襲 4-60DS",
-    "image": ""
+    "image": "./images/SR-PRD-077602-05.png"
   },
   {
     "id": "SR-PRD-077602-06",
@@ -733,7 +733,7 @@
     "model": "BX-55-06",
     "series": "BX",
     "name": "時鐘幻象 4-55MO",
-    "image": ""
+    "image": "./images/SR-PRD-077602-06.png"
   },
   {
     "id": "SR-PRD-939672-00",
@@ -1396,7 +1396,7 @@
     "series": "LOCK_CHIP",
     "category": "紋章鎖",
     "name": "BX-55-03 雄獅",
-    "image": ""
+    "image": "./images/LC-PRD-077602-03.png"
   },
   {
     "id": "LC-PRD-077602-04",
@@ -1405,7 +1405,7 @@
     "series": "LOCK_CHIP",
     "category": "紋章鎖",
     "name": "BX-55-04 極狐",
-    "image": ""
+    "image": "./images/LC-PRD-077602-04.png"
   },
   {
     "id": "LC-PRD-080572-00",
@@ -2393,6 +2393,6 @@
     "model": "UX-22",
     "series": "UX",
     "name": "消逝路西法 WW",
-    "image": ""
+    "image": "./images/SR-PRD-073741-00.png"
   }
 ]
