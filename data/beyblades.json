@@ -1,5 +1,69 @@
 [
   {
+    "id": "SR-PRD-990017-00",
+    "sourceId": "SR-PRD-990017-00",
+    "model": "BX-00",
+    "series": "BX",
+    "name": "幻獸刺心 5-60GP PINK-BBLD",
+    "image": ""
+  },
+  {
+    "id": "SR-PRD-990019-00",
+    "sourceId": "SR-PRD-990019-00",
+    "model": "BX-00",
+    "series": "BX",
+    "name": "飛龍旋翼 5-80GB ORANGE-BBLD",
+    "image": ""
+  },
+  {
+    "id": "SR-PRD-990020-00",
+    "sourceId": "SR-PRD-990020-00",
+    "model": "BX-00",
+    "series": "BX",
+    "name": "皓戰猛虎 3-60U BLUE-BBLD",
+    "image": ""
+  },
+  {
+    "id": "SR-PRD-990015-00",
+    "sourceId": "SR-PRD-990015-00",
+    "model": "BX-00",
+    "series": "BX",
+    "name": "蒼龍利刃 4-60R BLACK-BBLD",
+    "image": ""
+  },
+  {
+    "id": "SR-PRD-990016-00",
+    "sourceId": "SR-PRD-990016-00",
+    "model": "BX-00",
+    "series": "BX",
+    "name": "蒼龍利刃 4-60R BLUE-BBLD",
+    "image": ""
+  },
+  {
+    "id": "SR-PRD-990021-00",
+    "sourceId": "SR-PRD-990021-00",
+    "model": "BX-00",
+    "series": "BX",
+    "name": "暴龍霸擊 4-70Q BROWN-BBLD",
+    "image": ""
+  },
+  {
+    "id": "SR-PRD-990022-00",
+    "sourceId": "SR-PRD-990022-00",
+    "model": "BX-00",
+    "series": "BX",
+    "name": "戰犀重角 3-80S GRAY-BBLD",
+    "image": ""
+  },
+  {
+    "id": "SR-PRD-990018-00",
+    "sourceId": "SR-PRD-990018-00",
+    "model": "BX-00",
+    "series": "BX",
+    "name": "騎士長槍 4-80HN GREEN-BBLD",
+    "image": ""
+  },
+  {
     "id": "SR-PRD-910381-00",
     "sourceId": "SR-PRD-910381-00",
     "model": "BX-01",
