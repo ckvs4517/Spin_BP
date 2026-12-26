@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T01:25:03.565Z",
+  "generatedAt": "2026-12-26T01:07:59.708Z",
   "source": "https://beyblade.phstudy.org/data/main.json",
-  "sourceCount": 226,
-  "count": 297,
-  "mirrorDuplicatesRemoved": -71,
+  "sourceCount": 228,
+  "count": 298,
+  "mirrorDuplicatesRemoved": -70,
   "imageDownloads": 0,
   "imageMisses": 17,
   "dedupePolicy": "Preserve distinct color/product variants; collapse only explicit mirrored source IDs such as trailing R/RR aliases."

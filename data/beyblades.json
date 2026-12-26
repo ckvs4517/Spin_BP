@@ -756,7 +756,7 @@
     "sourceId": "SR-PRD-077602-01",
     "model": "BX-55-01",
     "series": "BX",
-    "name": "荷魯斯粉碎 3-85MO",
+    "name": "荷魯斯碎擊3-85MO",
     "image": "./images/SR-PRD-077602-01.png"
   },
   {
@@ -764,7 +764,7 @@
     "sourceId": "SR-PRD-077602-02",
     "model": "BX-55-02",
     "series": "BX",
-    "name": "荷魯斯粉碎 1-60BS",
+    "name": "荷魯斯碎擊1-60BS",
     "image": "./images/SR-PRD-077602-02.png"
   },
   {
@@ -772,7 +772,7 @@
     "sourceId": "SR-PRD-077602-03",
     "model": "BX-55-03",
     "series": "BX",
-    "name": "雄獅獠牙 T9-65HT",
+    "name": "雄獅獠牙T 9-65HT",
     "image": "./images/SR-PRD-077602-03.png"
   },
   {
@@ -780,7 +780,7 @@
     "sourceId": "SR-PRD-077602-04",
     "model": "BX-55-04",
     "series": "BX",
-    "name": "極狐爆擊 R6-70A",
+    "name": "極狐爆擊R 6-70A",
     "image": "./images/SR-PRD-077602-04.png"
   },
   {
@@ -788,7 +788,7 @@
     "sourceId": "SR-PRD-077602-05",
     "model": "BX-55-05",
     "series": "BX",
-    "name": "三角強襲 4-60DS",
+    "name": "三角強襲4-60DS",
     "image": "./images/SR-PRD-077602-05.png"
   },
   {
@@ -796,7 +796,7 @@
     "sourceId": "SR-PRD-077602-06",
     "model": "BX-55-06",
     "series": "BX",
-    "name": "時鐘幻象 4-55MO",
+    "name": "時鐘幻象4-55MO",
     "image": "./images/SR-PRD-077602-06.png"
   },
   {
@@ -1463,6 +1463,15 @@
     "image": "./images/LC-PRD-077602-03.png"
   },
   {
+    "id": "LC-PRD-077602-03R",
+    "sourceId": "LC-PRD-077602-03R",
+    "model": "LC-PRD-077602-03R",
+    "series": "LOCK_CHIP",
+    "category": "紋章鎖",
+    "name": "BX-55 雄獅",
+    "image": "./images/LC-PRD-077602-03R.png"
+  },
+  {
     "id": "LC-PRD-077602-04",
     "sourceId": "LC-PRD-077602-04",
     "model": "LC-PRD-077602-04",
@@ -1479,6 +1488,15 @@
     "category": "紋章鎖",
     "name": "BXG-51 蒼龍",
     "image": "./images/LC-PRD-080572-00.png"
+  },
+  {
+    "id": "LC-PRD-080619-00",
+    "sourceId": "LC-PRD-080619-00",
+    "model": "LC-PRD-080619-00",
+    "series": "LOCK_CHIP",
+    "category": "紋章鎖",
+    "name": "BXG-64 龍王",
+    "image": "./images/LC-PRD-080619-00.png"
   },
   {
     "id": "LC-PRD-080626-01",
@@ -2030,15 +2048,6 @@
     "image": "./images/LC-PRD-982432-03.png"
   },
   {
-    "id": "LC-PRD-990012-00",
-    "sourceId": "LC-PRD-990012-00",
-    "model": "LC-PRD-990012-00",
-    "series": "LOCK_CHIP",
-    "category": "紋章鎖",
-    "name": "BXG-64 龍王",
-    "image": ""
-  },
-  {
     "id": "LC-PRD-993872-00",
     "sourceId": "LC-PRD-993872-00",
     "model": "LC-PRD-993872-00",
@@ -2456,7 +2465,7 @@
     "sourceId": "SR-PRD-073741-00",
     "model": "UX-22",
     "series": "UX",
-    "name": "消逝路西法 WW",
+    "name": "幻滅路西法WW",
     "image": "./images/SR-PRD-073741-00.png"
   }
 ]
